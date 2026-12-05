@@ -13,4 +13,4 @@ A responsive single-page portfolio built with HTML, CSS, and a small amount of J
 Open `index.html` in a browser, or use VS Code's Live Server extension.
 
 ## Publish
-This is a static site and can be hosted on GitHub Pages or any static host.
+The site is hosted on GitHub Pages: https://omkarharkulkar.github.io
